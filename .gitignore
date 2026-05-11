@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs / vendored deps
+.venv/
+venv/
+env/
+.vendor/
+
+# Runtime artifacts & local caches
+runtime/
+.tmp/
+*.log
+
+# Smoke test outputs
+smoke_output/
+smoke_global_dedup/
+smoke_global_dedup_pass/
+smoke_incremental/
+smoke_near_dup/
+smoke_pairing/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
